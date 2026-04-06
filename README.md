@@ -21,13 +21,10 @@ A modern, single-screen Android weather app built with Jetpack Compose featuring
 
 ---
 
-## 📸 Screenshots
+## 📸 Types
 
-| Sunny | Rainy | Storm |
-|-------|-------|-------|
 | ☀️ Sky blue gradient | 🌧️ Deep navy gradient | ⛈️ Dark gradient |
 
-> *Add your screenshots here*
 
 ---
 
